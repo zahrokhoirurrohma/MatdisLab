@@ -1,0 +1,8 @@
+{
+  "name": "MatdisLab",
+  "description": "Platform belajar Matematika Diskrit interaktif dengan generator mind map otomatis dari materi kuliah, kuis multi-format, studi kasus graf, dan pelacak progres belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
